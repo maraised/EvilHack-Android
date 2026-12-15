@@ -253,6 +253,7 @@ public class NetHackIO
 				Log.print("EXCEPTED");
 			}
 			Log.print("native process finished");
+			Log.setRunning(false);
 			System.exit(0);
 		}
 	};

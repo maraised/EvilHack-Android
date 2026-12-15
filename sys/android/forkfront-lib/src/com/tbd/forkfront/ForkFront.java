@@ -57,7 +57,7 @@ public class ForkFront extends Activity
 		super.onCreate(savedInstanceState);
 
 		Log.init(this);
-		Log.print("EvilHack start, log: " + Log.where());
+		Log.print("EvilHack start");
 		Log.print("package " + getPackageName());
 		final Thread.UncaughtExceptionHandler previousHandler =
 				Thread.getDefaultUncaughtExceptionHandler();
@@ -245,6 +245,7 @@ public class ForkFront extends Activity
 		mCtrlDown = false;
 		mMetaDown = false;
 
+		Log.setRunning(true);
 		Log.print("onResume");
 		super.onResume();
 	}
@@ -257,6 +258,8 @@ public class ForkFront extends Activity
 		mMetaDown = false;
 
 		Log.print("onPause");
+		/* This is a normal pause, not a crash. */
+		Log.setRunning(false);
 		/* Write the game state now. If the phone kills the app in the
 		   background the player can still restore the game. */
 		if(nhState != null)
@@ -284,6 +287,7 @@ public class ForkFront extends Activity
 		mMetaDown = false;
 
 		Log.print("onDestroy()");
+		Log.setRunning(false);
 		if(nhState != null)
             nhState.saveAndQuit();
 		nhState = null;

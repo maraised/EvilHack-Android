@@ -34,8 +34,10 @@ pre-release, but it is not a Play Store signature.
 - Saves stay in the app's private folder.
 - Dumplogs are written to `Documents/nethack/`. If Android will not let the app
   write there, they go to the app's own folder instead.
-- The app writes a log to `Downloads/evilhack-log.txt` on Android 10 and newer.
-  On older Android it writes `nethack.log` in the app's external files folder.
+- Normal play writes no log file. If the app crashes, it saves that run's log
+  to `Downloads/evilhack-log.txt` on Android 10 and newer, or to `nethack.log`
+  in the app's external files folder on older Android. After a silent close,
+  start the app again once to get the log from the crashed run.
 
 ## Reporting a bug or a crash
 
@@ -44,7 +46,8 @@ Please include:
 - Phone model and Android version.
 - What you did just before the problem.
 - A save file that shows the problem, if you can share it.
-- `Downloads/evilhack-log.txt`, or the crash text if the app shows one.
+- `Downloads/evilhack-log.txt` (written after a crash), or the crash text if
+  the app shows one.
 
 Screenshots are welcome.
 
