@@ -79,5 +79,9 @@ holds older build notes from the NetHack-Android front end.
 - EvilHack by k21971 and contributors. The original code and data are under the
   NetHack General Public License; see `dat/license`.
 - Android front end based on NetHack-Android and ForkFront by gurrhack and
-  contributors; see the credits in the app.
-- Tileset and font credits are listed in the app.
+  contributors.
+- EvilHack tileset: based on the NetHack tiles by Warwick Allison, with
+  EvilHack tiles by k21971 and contributors.
+- Android port by maraised.
+
+These credits are also in the app under Settings, About, Credits.
