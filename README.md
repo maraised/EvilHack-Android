@@ -84,4 +84,4 @@ holds older build notes from the NetHack-Android front end.
   EvilHack tiles by k21971 and contributors.
 - Android port by maraised.
 
-These credits are also in the app under Settings, About, Credits.
+These credits are also in the app under Menu, About, Credits.
