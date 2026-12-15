@@ -83,8 +83,9 @@ holds older build notes from the NetHack-Android front end.
   NetHack General Public License; see `dat/license`.
 - Android front end based on NetHack-Android and ForkFront by gurrhack and
   contributors.
-- EvilHack tileset: based on the NetHack tiles by Warwick Allison, with
-  EvilHack tiles by k21971 and contributors.
+- EvilHack tileset: the Absurdly Evil 64x64 tileset by u/lemrent
+  ([Reddit post](https://www.reddit.com/r/nethack/comments/17pfayp/absurdly_evil_a_64x64_evilhack_tileset_soundpack/)),
+  with the floor tile from the Absurd tileset by John Shaw.
 - Android port by maraised.
 
 These credits are also in the app under Menu, About, Credits.
