@@ -28,7 +28,7 @@ pre-release, but it is not a Play Store signature.
 - The game is EvilHack 0.9.3, with its rules unchanged. See the
   [EvilHack changelog](https://github.com/k21971/EvilHack/blob/master/doc/evilhack-changelog.md)
   and the [NetHackWiki page](https://nethackwiki.com/wiki/EvilHack).
-- Android front end: touch screen play (tap the map, on-screen command buttons,
+- Android front end by gurr: touch screen play (tap the map, on-screen command buttons,
   on-screen keyboard, directional pad), tiled or text display, zoom and pan,
   and a settings screen.
 - Saves stay in the app's private folder.
