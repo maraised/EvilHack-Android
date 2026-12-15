@@ -9,7 +9,7 @@ welcome.
 
 ## Install
 
-1. Download `EvilHack-android-debug.apk` from the Releases page of this repository.
+1. Download `EvilHack-Android-1.0.0.apk` from the Releases page of this repository.
 2. Copy the APK to your phone and open it. Allow "install unknown apps" for your
    file manager if Android asks.
 3. The app is called **EvilHack** (package `com.tbd.EvilHack`). It has its own

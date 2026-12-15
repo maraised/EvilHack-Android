@@ -11,8 +11,8 @@ android {
     applicationId 'com.tbd.EvilHack'
     minSdk 21
     targetSdk 30
-    versionName '0.9.3-android-1'
-    versionCode 931
+    versionName '1.0.0'
+    versionCode 1000
   }
 
   compileOptions {
