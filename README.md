@@ -1,6 +1,6 @@
 # EvilHack for Android
 
-An Android port of [EvilHack](https://github.com/k21971/EvilHack) 0.9.3 by Keith Simpson, built on
+An Android port of [EvilHack](https://github.com/k21971/EvilHack) 0.9.3 by Keith Simpson (k21971), built on
 the ForkFront front end from [gurrhack/NetHack-Android](https://github.com/gurrhack/NetHack-Android).
 
 **Status: pre-release.** It is playable and has been tested on a phone, but it
