@@ -1,0 +1,18 @@
+pluginManagement {
+  repositories {
+    google()
+    mavenCentral()
+  }
+}
+
+dependencyResolutionManagement {
+  repositories {
+    google()
+    mavenCentral()
+  }
+}
+
+include ':app'
+include ':lib'
+project(':lib').projectDir = file('forkfront-lib')
+rootProject.name = 'NetHack-Android'

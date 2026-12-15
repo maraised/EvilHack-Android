@@ -1,0 +1,12 @@
+bin
+libs
+libs/*
+app/libs
+app/libs/*
+gen
+.gradle
+build
+local.properties
+# Built game data and native library copied in by `make install`.
+assets/nethackdir
+app/assets/nethackdir

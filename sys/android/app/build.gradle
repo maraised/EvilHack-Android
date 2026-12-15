@@ -1,0 +1,39 @@
+plugins {
+  id 'com.android.application'
+}
+
+android {
+
+  namespace 'com.tbd.NetHack'
+  compileSdk 34
+
+  defaultConfig {
+    applicationId 'com.tbd.EvilHack'
+    minSdk 21
+    targetSdk 30
+    versionName '0.9.3-android-1'
+    versionCode 931
+  }
+
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
+
+  lint {
+    disable 'MissingClass'
+  }
+
+  sourceSets {
+    main {
+      manifest.srcFile 'AndroidManifest.xml'
+      res.srcDirs = ['res']
+      assets.srcDirs = ['assets']
+      jniLibs.srcDirs = ['libs']
+    }
+  }
+}
+
+dependencies {
+  implementation project(':lib')
+}

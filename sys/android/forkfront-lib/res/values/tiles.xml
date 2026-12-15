@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="tileNames">
+        <item>EvilHack</item>
+        <item>Ascii (no tiles)</item>
+    </string-array>
+    <string-array name="tileValues">
+        <item>evil_64</item>
+        <item>TTY</item>
+    </string-array>
+
+</resources>
